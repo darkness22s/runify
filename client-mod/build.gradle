@@ -3,7 +3,7 @@ plugins {
 }
 
 group = 'me.zombie_striker'
-version = '1.0.0'
+version = '1.0.1'
 
 base {
     archivesName = 'qualityarmory-hit-preview'
@@ -16,9 +16,9 @@ repositories {
 
 dependencies {
     minecraft 'com.mojang:minecraft:1.21.11'
-    mappings 'net.fabricmc:yarn:1.21.11+build.1:v2'
-    modImplementation 'net.fabricmc:fabric-loader:0.17.3'
-    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.6+1.21.11'
+    mappings 'net.fabricmc:yarn:1.21.11+build.6:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.20.1'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.141.7+1.21.11'
 }
 
 java {
