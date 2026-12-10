@@ -1,6 +1,8 @@
 # QualityArmory Hit Preview (Fabric)
 
-Client-side hit preview for Minecraft 1.21.11 / Fabric Loader 0.17.3+ (Java 21).
+Client-side hit preview for Minecraft 1.21.11 / Fabric Loader 0.20.1+ (Java 21).
+
+Built against Yarn mappings `1.21.11+build.6`, Fabric API `0.141.7+1.21.11` and Fabric Loom `1.13.6`.
 
 ## Build
 
